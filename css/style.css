@@ -236,6 +236,34 @@ img {
   opacity: 0.92;
 }
 
+.add-to-cart-btn:disabled {
+  background-color: #6E6E6E;
+  color: #FFFFFF;
+  cursor: not-allowed;
+  opacity: 1;
+}
+
+.out-of-stock {
+  display: inline-block;
+  align-self: flex-start;
+  background-color: #FFEBEE;
+  color: #B71C1C;
+  font-size: 0.85rem;
+  font-weight: 700;
+  padding: 0.2rem 0.55rem;
+  border-radius: 4px;
+}
+
+.no-results {
+  grid-column: 1 / -1;
+  text-align: center;
+  font-weight: 600;
+  padding: 2rem 1rem;
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+}
+
 /* Footer */
 .site-footer {
   background-color: var(--brand-green);

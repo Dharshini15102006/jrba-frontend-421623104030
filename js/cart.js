@@ -16,6 +16,7 @@ function removeFromCart(id) {
   if (index !== -1) {
     cart.splice(index, 1);
   }
+  renderCart();
 }
 
 function getCartTotal() {

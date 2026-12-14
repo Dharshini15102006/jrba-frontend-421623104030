@@ -119,7 +119,9 @@ filterButtonsContainer.addEventListener("click", (event) => {
 
   const allButtons = filterButtonsContainer.querySelectorAll("button");
   allButtons.forEach((btn) => {
-    btn.classList.toggle("active", btn === clickedBtn);
+    const isSelected = btn === clickedBtn;
+    btn.classList.toggle("active", isSelected);
+    btn.setAttribute("aria-pressed", isSelected ? "true" : "false");
   });
 
   applyFilters();
